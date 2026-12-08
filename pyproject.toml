@@ -1,0 +1,21 @@
+[project]
+name = "agentic-ai"
+version = "0.1.0"
+description = "Notes, practice exercises, and milestone projects for the Agentic AI Roadmap."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+# Shared tooling across the entire repo (e.g., pytest, ruff, mypy)
+dev = []
+# Scratch scripts, notebooks, and codelabs (e.g., ipykernel, jupyter)
+practice = []
+# Phase 0: FastAPI, Pydantic, async HTTP, auth, testing
+phase-0 = []
+# Phase 1: Google ADK & local MCP servers
+phase-1 = []
+# Phase 2: Multi-agent orchestration, ADK Graph Workflows, A2A, local evals
+phase-2 = []
+# Phases 3 & 4: Cloud deployment, Cloud SQL/Redis, grounding, observability & security
+phase-3-4 = []

@@ -1,0 +1,41 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Secrets & credentials (NEVER commit)
+.env
+.env.*
+!.env.example
+*service-account*.json
+*credentials*.json
+*.pem
+*.key
+
+# Local databases, logs & ADK runtime state
+*.sqlite
+*.sqlite3
+*.db
+*.log
+.adk/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
